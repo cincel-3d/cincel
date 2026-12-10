@@ -1,0 +1,143 @@
+{
+  "booleans": {
+    "aligned_boxes": {
+      "examples": [],
+      "failures": 0,
+      "identity_errors": 0,
+      "invalid_meshes": 0,
+      "kernel_errors": 0,
+      "operations": 600,
+      "seconds": 0.0422354,
+      "worst_identity_error": 5.075305255429288e-16
+    },
+    "curved": {
+      "examples": [],
+      "failures": 0,
+      "identity_errors": 0,
+      "invalid_meshes": 0,
+      "kernel_errors": 0,
+      "operations": 600,
+      "seconds": 0.2068368,
+      "worst_identity_error": 2.6729060375973847e-15
+    },
+    "pairs_per_family": 200,
+    "rotated_boxes": {
+      "examples": [],
+      "failures": 0,
+      "identity_errors": 0,
+      "invalid_meshes": 0,
+      "kernel_errors": 0,
+      "operations": 600,
+      "seconds": 0.0770054,
+      "worst_identity_error": 7.247225824891812e-16
+    },
+    "touching_boxes": {
+      "examples": [],
+      "failures": 0,
+      "identity_errors": 0,
+      "invalid_meshes": 0,
+      "kernel_errors": 0,
+      "operations": 600,
+      "seconds": 0.1049739,
+      "worst_identity_error": 6.047172219234895e-16
+    }
+  },
+  "determinism": [
+    {
+      "glb_sha256": "b29215e6a61f94eb5c3bdb1f0fb36cb80f08f7648254b1e33d63d3d3a5485f56",
+      "repeatable": true,
+      "script": "turret",
+      "stl_sha256": "19de46155f7f74a7ea1ae439fb7b6f16bad4d868941715a3b1d72f5ffd3a2321"
+    },
+    {
+      "glb_sha256": "0cd65b71d5c100b5590a20d70df1cb61e1af6028b370e7df352befe641be6a13",
+      "repeatable": true,
+      "script": "box",
+      "stl_sha256": "1ba8240e1a1e4ce0f823785e73c91ef7b6dc0438249e04fad2b2b06a7b510de5"
+    },
+    {
+      "glb_sha256": "060462761c682ffc05499760ce7d6b59f7934e0f217de8ccfde0494e8919345a",
+      "repeatable": true,
+      "script": "hardware",
+      "stl_sha256": "94fd9df43f85044321565a81616d56b611e3e06bf42d8f8d99c3cb69e0cc565c"
+    },
+    {
+      "glb_sha256": "6e05e6efe631420986e32111da77f87f5fcdf6903e6667884bfd7fc96391e4e1",
+      "repeatable": true,
+      "script": "props",
+      "stl_sha256": "f3e41754058f805b592318b2d2aa4ed5fa6863ac1b867906a6489ca6d31ff48c"
+    }
+  ],
+  "latency_ms": {
+    "edits": [
+      {
+        "edit": "turret: radar dish size",
+        "ms": 5.5104999999999995
+      },
+      {
+        "edit": "turret: barrel length",
+        "ms": 6.1805
+      },
+      {
+        "edit": "box: lid thickness",
+        "ms": 4.2049
+      }
+    ],
+    "first_run_turret": 59.8495,
+    "preview_512": 3.8428
+  },
+  "replies": {
+    "characters_per_token": 3.0,
+    "sizes": [
+      {
+        "characters": 402,
+        "estimated_tokens": 134,
+        "reply": "first run: turret"
+      },
+      {
+        "characters": 141,
+        "estimated_tokens": 47,
+        "reply": "first run: box"
+      },
+      {
+        "characters": 378,
+        "estimated_tokens": 126,
+        "reply": "first run: hardware"
+      },
+      {
+        "characters": 319,
+        "estimated_tokens": 107,
+        "reply": "first run: props"
+      },
+      {
+        "characters": 156,
+        "estimated_tokens": 52,
+        "reply": "edit: turret: radar dish size"
+      },
+      {
+        "characters": 364,
+        "estimated_tokens": 122,
+        "reply": "edit: turret: barrel length"
+      },
+      {
+        "characters": 153,
+        "estimated_tokens": 51,
+        "reply": "edit: box: lid thickness"
+      }
+    ]
+  },
+  "thingi10k": {
+    "booleans": {
+      "examples": [],
+      "failures": 0,
+      "identity_errors": 0,
+      "invalid_meshes": 0,
+      "kernel_errors": 0,
+      "operations": 1800,
+      "seconds": 39.6378975,
+      "worst_identity_error": 5.882908289255336e-11
+    },
+    "models": 200,
+    "refused": []
+  }
+}

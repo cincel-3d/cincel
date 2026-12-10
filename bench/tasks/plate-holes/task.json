@@ -1,0 +1,6 @@
+{
+  "category": "exact",
+  "level": 1,
+  "prompt": "A rectangular plate 80 x 50 x 6 mm, centered on the origin in X and Y, its bottom face on z = 0, the 80 mm side along X. Four through holes of diameter 6 mm, each hole center 8 mm in from both nearest edges.",
+  "checks": { "bodies": 1, "holes": 4, "size": [80, 50, 6] }
+}

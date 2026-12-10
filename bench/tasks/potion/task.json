@@ -1,0 +1,6 @@
+{
+  "category": "prop",
+  "level": 1,
+  "prompt": "Build the game prop shown in the concept sheet art.png (orthographic front, right and top views; the top view has its back edge up). It stands on z = 0, centered on the Z axis, its front facing -Y. Its total height, cork included, is 92 mm. Keep the flask and the cork as separate parts.",
+  "checks": { "size": [60, 60, 92] }
+}

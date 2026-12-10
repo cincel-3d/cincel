@@ -1,0 +1,19 @@
+[package]
+name = "cincel-cli"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+cincel-scene.workspace = true
+cincel-kernel = { workspace = true, features = ["parallel"] }
+cincel-session.workspace = true
+cincel-script.workspace = true
+cincel-export.workspace = true
+cincel-mcp.workspace = true
+
+[[bin]]
+name = "cincel"
+path = "src/main.rs"

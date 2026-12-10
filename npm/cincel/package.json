@@ -1,0 +1,24 @@
+{
+  "name": "cincel",
+  "version": "0.1.0",
+  "description": "Headless 3D modeling engine for AI agents: TypeScript scripts in, exact solids, previews and game-ready GLB, STL and STEP out. `npx cincel mcp` serves it over MCP.",
+  "license": "MIT OR Apache-2.0",
+  "repository": { "type": "git", "url": "git+https://github.com/cincel-3d/cincel.git", "directory": "npm/cincel" },
+  "homepage": "https://github.com/cincel-3d/cincel#readme",
+  "mcpName": "io.github.cincel-3d/cincel",
+  "type": "module",
+  "bin": { "cincel": "bin/cincel.js" },
+  "files": ["bin/cincel.js", "platforms.json", "README.md", "LICENSE-MIT", "LICENSE-APACHE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "mcp-server", "3d", "cad", "modeling", "gltf", "stl", "step", "ai-agents"],
+  "optionalDependencies": {
+    "@cincel-3d/win32-x64": "0.1.0",
+    "@cincel-3d/win32-arm64": "0.1.0",
+    "@cincel-3d/darwin-x64": "0.1.0",
+    "@cincel-3d/darwin-arm64": "0.1.0",
+    "@cincel-3d/linux-x64-gnu": "0.1.0",
+    "@cincel-3d/linux-arm64-gnu": "0.1.0",
+    "@cincel-3d/linux-x64-musl": "0.1.0",
+    "@cincel-3d/linux-arm64-musl": "0.1.0"
+  }
+}

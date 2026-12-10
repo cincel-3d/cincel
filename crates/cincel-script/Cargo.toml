@@ -1,0 +1,36 @@
+[package]
+name = "cincel-script"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+cincel-scene.workspace = true
+cincel-graph.workspace = true
+cincel-field.workspace = true
+cincel-session.workspace = true
+oxc_allocator = "=0.162.0"
+oxc_parser = "=0.162.0"
+oxc_ast = "=0.162.0"
+oxc_ast_visit = "=0.162.0"
+oxc_syntax = "=0.162.0"
+oxc_span = "=0.162.0"
+rquickjs = { version = "=0.15.0", optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# rquickjs bundles C bindings for the common targets but not for the LLVM MinGW one; there they are
+# generated at build time (needs libclang, see .cargo/config.toml).
+[target.'cfg(all(windows, target_env = "gnu", target_abi = "llvm"))'.dependencies]
+rquickjs = { version = "=0.15.0", features = ["bindgen"], optional = true }
+
+[features]
+default = ["quickjs"]
+# The built-in QuickJS sandbox that runs scripts in native builds. The WebAssembly build leaves it
+# out and runs scripts in the host's own JavaScript engine through `HostedRun`.
+quickjs = ["dep:rquickjs"]
+
+[dev-dependencies]
+cincel-kernel.workspace = true

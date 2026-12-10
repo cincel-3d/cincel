@@ -1,0 +1,61 @@
+[workspace]
+resolver = "3"
+members = ["acceptance", "crates/*"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/cincel-3d/cincel"
+rust-version = "1.90"
+
+[profile.release]
+debug = "line-tables-only"
+
+[workspace.dependencies]
+cincel-scene = { path = "crates/cincel-scene", version = "0.1.0" }
+cincel-kernel = { path = "crates/cincel-kernel", version = "0.1.0" }
+cincel-graph = { path = "crates/cincel-graph", version = "0.1.0" }
+cincel-script = { path = "crates/cincel-script", version = "0.1.0" }
+cincel-render = { path = "crates/cincel-render", version = "0.1.0" }
+cincel-export = { path = "crates/cincel-export", version = "0.1.0" }
+cincel-session = { path = "crates/cincel-session", version = "0.1.0" }
+cincel-reference = { path = "crates/cincel-reference", version = "0.1.0" }
+cincel-uv = { path = "crates/cincel-uv", version = "0.1.0" }
+cincel-texture = { path = "crates/cincel-texture", version = "0.1.0" }
+cincel-collision = { path = "crates/cincel-collision", version = "0.1.0" }
+cincel-profile = { path = "crates/cincel-profile", version = "0.1.0" }
+cincel-minecraft = { path = "crates/cincel-minecraft", version = "0.1.0" }
+cincel-brep = { path = "crates/cincel-brep", version = "0.1.0" }
+cincel-field = { path = "crates/cincel-field", version = "0.1.0" }
+cincel-select = { path = "crates/cincel-select", version = "0.1.0" }
+cincel-subdivide = { path = "crates/cincel-subdivide", version = "0.1.0" }
+cincel-simplify = { path = "crates/cincel-simplify", version = "0.1.0" }
+cincel-mcp = { path = "crates/cincel-mcp", version = "0.1.0" }
+manifold-rust = "=0.19.6"
+
+# What users download: no debug info, whole-program optimization, symbols stripped.
+[profile.dist]
+inherits = "release"
+debug = false
+strip = true
+lto = "fat"
+codegen-units = 1
+
+# Parsing, protocol and file-format code runs once per call and is not on a hot path; optimizing
+# it for size keeps the download small without slowing modeling (kernel, render, QuickJS stay -O3).
+[profile.dist.package.oxc_parser]
+opt-level = "s"
+[profile.dist.package.oxc_ast]
+opt-level = "s"
+[profile.dist.package.oxc_ast_visit]
+opt-level = "s"
+[profile.dist.package.rmcp]
+opt-level = "s"
+[profile.dist.package.serde_json]
+opt-level = "s"
+[profile.dist.package.schemars]
+opt-level = "s"
+[profile.dist.package.tokio]
+opt-level = "s"
+[profile.dist.package.gltf-json]
+opt-level = "s"

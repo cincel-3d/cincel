@@ -1,0 +1,21 @@
+{
+  "name": "@cincel-3d/engine",
+  "version": "0.1.0",
+  "description": "Cincel's 3D modeling engine in WebAssembly: run TypeScript modeling scripts, render previews and export GLB, STL and STEP in browsers and Node.",
+  "license": "MIT OR Apache-2.0",
+  "repository": { "type": "git", "url": "git+https://github.com/cincel-3d/cincel.git", "directory": "npm/engine" },
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.js" }
+  },
+  "files": ["index.js", "index.d.ts", "realm.js", "wasm/cincel_wasm.js", "wasm/cincel_wasm_bg.wasm", "LICENSE-MIT", "LICENSE-APACHE"],
+  "sideEffects": false,
+  "engines": { "node": ">=20" },
+  "keywords": ["3d", "cad", "modeling", "wasm", "gltf", "stl", "step", "ai-agents"],
+  "scripts": {
+    "build": "node ../build_engine.ts",
+    "test": "node --test test/*.test.js"
+  }
+}

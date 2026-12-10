@@ -1,0 +1,14 @@
+[package]
+name = "cincel-acceptance"
+description = "Pruebas de aceptación de los núcleos geométricos candidatos (fase 0)."
+version = "0.0.0"
+publish = false
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+manifold-rust = "=0.19.6"
+arris = "=0.13.0"
+monstertruck = { version = "=0.4.3", features = ["solid", "step"] }
+solidcore = "=1.0.1"

@@ -1,0 +1,6 @@
+{
+  "category": "prop",
+  "level": 1,
+  "prompt": "Build the game prop shown in the concept sheet art.png (orthographic front, right and top views; the top view has its back edge up). It stands on z = 0, centered on the Z axis, its front facing -Y. The base is 80 mm wide. Keep base, glass, roof and ring as separate parts.",
+  "checks": { "size": [80, 80, 129] }
+}

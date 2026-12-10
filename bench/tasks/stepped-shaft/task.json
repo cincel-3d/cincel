@@ -1,0 +1,6 @@
+{
+  "category": "exact",
+  "level": 1,
+  "prompt": "A turned shaft on the Z axis, starting at z = 0 and going up: diameter 20 mm for the first 30 mm, then diameter 14 mm for the next 40 mm, then diameter 10 mm for the last 20 mm (90 mm long in total). Sharp steps, no chamfers.",
+  "checks": { "bodies": 1, "holes": 0, "size": [20, 20, 90] }
+}

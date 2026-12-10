@@ -1,0 +1,6 @@
+{
+  "category": "prop",
+  "level": 3,
+  "prompt": "Build the game prop shown in the concept sheet art.png (orthographic front, right and top views; the top view has its back edge up). It stands on z = 0, centered on the Z axis, its front facing -Y. The round base is 80 mm across. Model the base, the turning ring, the hull, both barrels and the radar as separate parts; the barrels are hollow tubes and the base has its ring of bolt holes.",
+  "checks": { "size": [80, 135, 63.4] }
+}

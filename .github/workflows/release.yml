@@ -1,0 +1,196 @@
+# A tag vX.Y.Z builds `cincel` for every platform in npm/cincel/platforms.json, packs the npm
+# packages (cincel, @cincel-3d/<platform>, @cincel-3d/engine), publishes them through npm trusted
+# publishing (no stored token, provenance attached), lists the server in the MCP registry and
+# attaches the archives to a GitHub release. Run by hand, it only builds and packs: npm trusted
+# publishing can only be set up for packages that already exist, so the very first version is
+# published from the `npm-packages` artifact by a maintainer (see npm/README.md).
+name: release
+on:
+  push:
+    tags: ["v*.*.*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build:
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - { rust: x86_64-pc-windows-msvc, os: windows-latest }
+          - { rust: aarch64-pc-windows-msvc, os: windows-11-arm }
+          - { rust: x86_64-apple-darwin, os: macos-15-intel }
+          - { rust: aarch64-apple-darwin, os: macos-latest }
+          - { rust: x86_64-unknown-linux-gnu, os: ubuntu-22.04 }
+          - { rust: aarch64-unknown-linux-gnu, os: ubuntu-22.04-arm }
+          - { rust: x86_64-unknown-linux-musl, os: ubuntu-latest, musl: true }
+          - { rust: aarch64-unknown-linux-musl, os: ubuntu-24.04-arm, musl: true }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.rust }}
+      - name: Install the musl C toolchain
+        if: matrix.musl
+        run: sudo apt-get update && sudo apt-get install -y musl-tools
+      - run: cargo build --profile dist --locked --target ${{ matrix.rust }} -p cincel-cli
+      - name: Check the binary runs
+        shell: bash
+        run: |
+          binary=target/${{ matrix.rust }}/dist/cincel
+          [ -f "$binary.exe" ] && binary="$binary.exe"
+          "$binary" examples/caja.ts
+          mkdir -p binaries/${{ matrix.rust }}
+          cp "$binary" binaries/${{ matrix.rust }}/
+      - uses: actions/upload-artifact@v5
+        with:
+          name: cincel-${{ matrix.rust }}
+          path: binaries/
+
+  engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: cargo install wasm-bindgen-cli --locked --version "$(grep -oP 'wasm-bindgen = "=\K[\d.]+' crates/cincel-wasm/Cargo.toml)"
+      - run: npm run build
+        working-directory: npm/engine
+      - run: npm test
+        working-directory: npm/engine
+      - uses: actions/upload-artifact@v5
+        with:
+          name: engine
+          path: npm/engine/
+
+  package:
+    needs: [build, engine]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v5
+        with:
+          pattern: cincel-*
+          path: binaries
+          merge-multiple: true
+      - uses: actions/download-artifact@v5
+        with:
+          name: engine
+          path: npm/engine
+      - name: Read the version, and check a tag matches it
+        run: |
+          version=$(grep -oP '^version = "\K[^"]+' crates/cincel-cli/Cargo.toml)
+          if [ "$GITHUB_REF_TYPE" = tag ] && [ "$GITHUB_REF_NAME" != "v$version" ]; then
+            echo "tag $GITHUB_REF_NAME does not match version $version in crates/cincel-cli/Cargo.toml"; exit 1
+          fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+      - run: node npm/build_platforms.ts binaries "$VERSION"
+      - name: Pack every npm package, platform packages first
+        run: |
+          npm version "$VERSION" --no-git-tag-version --allow-same-version --prefix npm/engine
+          mkdir packages
+          # The leading ./ matters: npm reads a bare "npm/engine" as a GitHub repository.
+          for folder in ./npm/dist/@cincel-3d/*/ ./npm/dist/cincel/ ./npm/engine/; do
+            npm pack "$folder" --pack-destination packages
+          done
+          ls packages
+      - name: Archive the binaries for the GitHub release
+        run: |
+          mkdir release
+          for folder in binaries/*/; do
+            target=$(basename "$folder")
+            tar -czf "release/cincel-$VERSION-$target.tar.gz" -C "$folder" .
+          done
+      - uses: actions/upload-artifact@v5
+        with:
+          name: npm-packages
+          path: packages/
+      - uses: actions/upload-artifact@v5
+        with:
+          name: release-archives
+          path: release/
+
+  publish:
+    needs: package
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      contents: write # the GitHub release
+      id-token: write # npm trusted publishing and the MCP registry (OIDC)
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.1
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm install -g npm@latest
+      - uses: actions/download-artifact@v5
+        with:
+          name: npm-packages
+          path: packages
+      - uses: actions/download-artifact@v5
+        with:
+          name: release-archives
+          path: release
+      # Platform packages first, so the launcher never points at a version that is missing. A
+      # version already on the registry (the first one, published by hand) is skipped.
+      - name: Publish the npm packages
+        run: |
+          publish() {
+            manifest=$(tar -xOzf "$1" package/package.json)
+            name=$(node -p 'JSON.parse(process.argv[1]).name' "$manifest")
+            version=$(node -p 'JSON.parse(process.argv[1]).version' "$manifest")
+            if npm view "$name@$version" version >/dev/null 2>&1; then
+              echo "$name@$version is already published"
+            else
+              npm publish "$1" --access public
+            fi
+          }
+          for tarball in packages/cincel-3d-*.tgz; do
+            case "$tarball" in *cincel-3d-engine-*) continue ;; esac
+            publish "$tarball"
+          done
+          publish packages/cincel-[0-9]*.tgz
+          publish packages/cincel-3d-engine-*.tgz
+      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - name: Install the MCP registry publisher, checking its signature
+        run: |
+          set -euo pipefail
+          os="$(uname -s | tr '[:upper:]' '[:lower:]')"
+          arch="$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')"
+          archive="mcp-publisher_${os}_${arch}.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+          rm -f "$archive" "$archive.sigstore.json"
+      - name: List the server in the MCP registry
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          jq --arg v "$version" '.version = $v | .packages[0].version = $v' server.json > server.tmp && mv server.tmp server.json
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
+      - name: GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" release/* --title "Cincel ${GITHUB_REF_NAME#v}" --generate-notes

@@ -1,0 +1,6 @@
+{
+  "category": "exact",
+  "level": 3,
+  "prompt": "A bent tube with outer diameter 20 mm and 2 mm wall, open at both ends. Its center line starts at (0, 0, 0), runs straight up the Z axis, turns through a 90 degree bend of 25 mm center-line radius, and runs along +X to end at (60, 0, 40). The straight runs meet the bend tangentially, so the corner point of the two straight lines is (0, 0, 40).",
+  "checks": { "bodies": 1, "holes": 1 }
+}

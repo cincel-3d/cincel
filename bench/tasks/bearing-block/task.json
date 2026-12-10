@@ -1,0 +1,6 @@
+{
+  "category": "assembly",
+  "level": 3,
+  "prompt": "A pillow block assembly, every part a separate body. Housing: a block 40 x 20 x 34 mm (40 along X, 20 along Y), centered on the origin in X and Y, bottom on z = 0, with a 22 mm through bore along Y whose axis is at z = 20, and two vertical 5.5 mm through holes at x = -16 and x = 16 (y = 0). In the bore, centered on y = 0, a 608 deep-groove ball bearing (22 mm outside, 8 mm bore, 7 mm wide) modeled as three parts: outer ring, inner ring, and the ring of balls. Through the bearing, a steel shaft of diameter 8 mm and length 60 mm along Y, centered on y = 0, on the bore axis.",
+  "checks": { "size": [40, 60, 34] }
+}

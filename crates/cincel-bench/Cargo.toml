@@ -1,0 +1,19 @@
+[package]
+name = "cincel-bench"
+description = "Cincel's benchmark: engine measurements against the design goals, and the grader for AI modeling tasks."
+version = "0.1.0"
+publish = false
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+cincel-kernel = { workspace = true, features = ["parallel"] }
+cincel-scene.workspace = true
+cincel-session.workspace = true
+cincel-script.workspace = true
+cincel-render = { workspace = true, features = ["parallel"] }
+cincel-export.workspace = true
+serde_json = "1"
+sha2 = "0.11"

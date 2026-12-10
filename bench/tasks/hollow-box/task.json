@@ -1,0 +1,6 @@
+{
+  "category": "exact",
+  "level": 3,
+  "prompt": "An open-top box with outside dimensions 70 x 50 x 30 mm (70 along X), centered on the origin in X and Y, bottom on z = 0. Walls and floor are 2 mm thick. The four outer vertical edges are rounded with a 6 mm radius (the inner corners follow with 4 mm). The top is open.",
+  "checks": { "bodies": 1, "holes": 0, "size": [70, 50, 30] }
+}

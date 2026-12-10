@@ -1,0 +1,14 @@
+{
+  "views": [
+    "front",
+    "right",
+    "top"
+  ],
+  "known": "front x 80",
+  "parts": {
+    "base": "front C8, right C8",
+    "glass": "front C5, right C5",
+    "handle": "front C1, right C1",
+    "roof": "front C3, right C3"
+  }
+}

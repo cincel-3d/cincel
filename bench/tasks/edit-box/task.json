@@ -1,0 +1,12 @@
+{
+  "category": "edit",
+  "level": 2,
+  "prompt": "An open-top box 50 x 50 x 30 mm outside, centered on the origin in X and Y, bottom on z = 0, with 2 mm walls and a 2 mm floor. The top is open.",
+  "edits": [
+    "Make the walls 3 mm thick, keeping the outside size.",
+    "Make the floor 4 mm thick, keeping the outside size.",
+    "Cut a round hole of diameter 20 mm through the center of the floor.",
+    "Chamfer the four outer top edges of the walls 1 mm x 45 degrees."
+  ],
+  "checks": { "bodies": 1, "holes": 1, "size": [50, 50, 30] }
+}

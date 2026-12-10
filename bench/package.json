@@ -1,0 +1,24 @@
+{
+  "name": "cincel-bench",
+  "private": true,
+  "type": "module",
+  "description": "Benchmark harness for Cincel: GLB validation through the real MCP server, and AI modeling tasks.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "validate-glb": "node engine/validate_glb.ts",
+    "godot-import": "node engine/godot_import.ts",
+    "ai": "node ai/run.ts",
+    "report": "node ai/report.ts",
+    "art": "node art/make_art.ts"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.19.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "three": "^0.187.0",
+    "three-bvh-csg": "^0.0.19",
+    "three-mesh-bvh": "^0.10.0"
+  }
+}

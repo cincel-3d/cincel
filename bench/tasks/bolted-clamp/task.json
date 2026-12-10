@@ -1,0 +1,6 @@
+{
+  "category": "assembly",
+  "level": 2,
+  "prompt": "A bolted clamp assembly, every part a separate body. Base plate 100 x 60 x 10 mm (100 along X), centered on the origin in X and Y, occupying z = 0..10. Clamp bar 100 x 20 x 8 mm centered on it, occupying z = 10..18. Both have 6.6 mm clearance holes at x = -40 and x = 40 on the X axis. In each hole an ISO 4017 M6 hex bolt, 25 mm long under the head (head 10 mm across flats, 4 mm tall, plain 6 mm shank, no thread modeled), its head resting on top of the bar with one pair of flats facing ±Y. Under the base plate, on each bolt, an ISO 4032 M6 hex nut (10 mm across flats, 5.2 mm thick) touching the plate, flats aligned with the bolt head.",
+  "checks": { "size": [100, 60, 29] }
+}

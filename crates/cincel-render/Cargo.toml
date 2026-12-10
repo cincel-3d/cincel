@@ -1,0 +1,17 @@
+[package]
+name = "cincel-render"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[features]
+# Renders views, and bands of rows within each view, on a thread pool. Output stays bit-identical:
+# every sample and pixel is computed by the same arithmetic in the same order, whatever the split.
+parallel = ["dep:rayon"]
+
+[dependencies]
+cincel-scene.workspace = true
+png = "0.18"
+rayon = { version = "1.10", optional = true }

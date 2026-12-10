@@ -1,0 +1,6 @@
+{
+  "category": "exact",
+  "level": 2,
+  "prompt": "A round flange: a disc of diameter 100 mm and thickness 12 mm on the Z axis, bottom face on z = 0. A central through bore of diameter 30 mm. Six through holes of diameter 9 mm equally spaced on a 76 mm diameter bolt circle, the first one centered on the +X axis. Chamfer the top outer edge 1.5 mm x 45 degrees.",
+  "checks": { "bodies": 1, "holes": 7, "size": [100, 100, 12] }
+}

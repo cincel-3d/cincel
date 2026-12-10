@@ -1,0 +1,6 @@
+{
+  "category": "exact",
+  "level": 3,
+  "prompt": "A solid transition piece (a loft): a 40 x 40 mm square at z = 0, centered on the Z axis with its sides parallel to X and Y, blending with straight (ruled) sides into a circle of diameter 30 mm at z = 50, also centered on the Z axis.",
+  "checks": { "bodies": 1, "holes": 0, "size": [40, 40, 50] }
+}

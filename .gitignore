@@ -1,0 +1,11 @@
+/target
+/.cargo/config.toml
+/acceptance/out/
+/bench/node_modules/
+/bench/out/
+/bench/tasks/*/reference/
+/bench/results/ai/*-fake.jsonl
+/npm/dist/
+/npm/engine/wasm/
+/npm/engine/LICENSE-*
+/npm/cincel/LICENSE-*

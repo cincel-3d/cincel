@@ -1,0 +1,59 @@
+# Every push and pull request: format, lint, licenses, tests on the three desktop systems, the
+# WebAssembly package's tests, and a byte comparison of native and WebAssembly exports.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets --release -- -D warnings
+      - uses: EmbarkStudios/cargo-deny-action@v2
+
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo test --workspace --release
+
+  wasm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Install wasm-bindgen (the version cincel-wasm pins)
+        run: cargo install wasm-bindgen-cli --locked --version "$(grep -oP 'wasm-bindgen = "=\K[\d.]+' crates/cincel-wasm/Cargo.toml)"
+      - run: cargo build --release -p cincel-cli
+      - run: npm run build
+        working-directory: npm/engine
+      - run: npm test
+        working-directory: npm/engine
+        env:
+          CINCEL_CLI: ${{ github.workspace }}/target/release/cincel

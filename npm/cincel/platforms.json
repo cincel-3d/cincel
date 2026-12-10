@@ -1,0 +1,13 @@
+{
+  "//": "One npm package per native build. Read by bin/cincel.js (to find the binary) and by ../build_platforms.ts (to make the packages).",
+  "platforms": [
+    { "package": "@cincel-3d/win32-x64", "os": "win32", "cpu": "x64", "rust": "x86_64-pc-windows-msvc", "binary": "cincel.exe" },
+    { "package": "@cincel-3d/win32-arm64", "os": "win32", "cpu": "arm64", "rust": "aarch64-pc-windows-msvc", "binary": "cincel.exe" },
+    { "package": "@cincel-3d/darwin-x64", "os": "darwin", "cpu": "x64", "rust": "x86_64-apple-darwin", "binary": "cincel" },
+    { "package": "@cincel-3d/darwin-arm64", "os": "darwin", "cpu": "arm64", "rust": "aarch64-apple-darwin", "binary": "cincel" },
+    { "package": "@cincel-3d/linux-x64-gnu", "os": "linux", "cpu": "x64", "libc": "glibc", "rust": "x86_64-unknown-linux-gnu", "binary": "cincel" },
+    { "package": "@cincel-3d/linux-arm64-gnu", "os": "linux", "cpu": "arm64", "libc": "glibc", "rust": "aarch64-unknown-linux-gnu", "binary": "cincel" },
+    { "package": "@cincel-3d/linux-x64-musl", "os": "linux", "cpu": "x64", "libc": "musl", "rust": "x86_64-unknown-linux-musl", "binary": "cincel" },
+    { "package": "@cincel-3d/linux-arm64-musl", "os": "linux", "cpu": "arm64", "libc": "musl", "rust": "aarch64-unknown-linux-musl", "binary": "cincel" }
+  ]
+}

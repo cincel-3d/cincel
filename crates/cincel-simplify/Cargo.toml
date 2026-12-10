@@ -1,0 +1,13 @@
+[package]
+name = "cincel-simplify"
+version = "0.1.0"
+description = "Attribute-aware mesh simplification for Cincel's levels of detail: a pure-Rust port of meshoptimizer's simplifier."
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+include = ["src", "NOTICE-meshoptimizer", "Cargo.toml"]
+
+[dev-dependencies]
+# The C++ original, as the oracle the port must match bit for bit (native builds only).
+meshopt = "0.7"

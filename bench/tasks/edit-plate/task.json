@@ -1,0 +1,11 @@
+{
+  "category": "edit",
+  "level": 1,
+  "prompt": "A flat plate 60 x 40 x 5 mm, centered on the origin in X and Y, bottom on z = 0, the long side along X, with two through holes of diameter 5 mm on the X axis at x = -20 and x = 20.",
+  "edits": [
+    "Make the plate 80 mm long instead, and move the two holes so each stays 10 mm from its end of the plate (center to end).",
+    "Add a third hole of the same size in the middle of the plate.",
+    "Round the four vertical corner edges of the plate with a 4 mm radius."
+  ],
+  "checks": { "bodies": 1, "holes": 3, "size": [80, 40, 5] }
+}

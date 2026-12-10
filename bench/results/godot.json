@@ -1,0 +1,1453 @@
+{
+  "godot": "4.7.2.stable.official.ed1daf0bf",
+  "summary": {
+    "files": 80,
+    "mismatched": 0,
+    "import_problems": 0
+  },
+  "problems": [],
+  "files": [
+    {
+      "file": "general-turret-flat.glb",
+      "profile": "general",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "general-turret-flat.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "general-turret-palette-lods.glb",
+      "profile": "general",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "general-turret-palette-lods.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "general-turret-pieces-collider-dynamic.glb",
+      "profile": "general",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "general-turret-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 69,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "general-turret-hull-collider-kinematic.glb",
+      "profile": "general",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "general-turret-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "general-turret-mesh-collider.glb",
+      "profile": "general",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "general-turret-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "general-box-flat.glb",
+      "profile": "general",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "general-box-flat.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 0,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "general-box-palette-lods.glb",
+      "profile": "general",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "general-box-palette-lods.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 0,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "general-box-pieces-collider-dynamic.glb",
+      "profile": "general",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "general-box-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 29,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "general-box-hull-collider-kinematic.glb",
+      "profile": "general",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "general-box-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 2,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "general-box-mesh-collider.glb",
+      "profile": "general",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "general-box-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 2,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "general-hardware-flat.glb",
+      "profile": "general",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "general-hardware-flat.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "general-hardware-palette-lods.glb",
+      "profile": "general",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "general-hardware-palette-lods.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "general-hardware-pieces-collider-dynamic.glb",
+      "profile": "general",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "general-hardware-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 74,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "general-hardware-hull-collider-kinematic.glb",
+      "profile": "general",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "general-hardware-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "general-hardware-mesh-collider.glb",
+      "profile": "general",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "general-hardware-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "general-props-flat.glb",
+      "profile": "general",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "general-props-flat.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 0,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "general-props-palette-lods.glb",
+      "profile": "general",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "general-props-palette-lods.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 0,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "general-props-pieces-collider-dynamic.glb",
+      "profile": "general",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "general-props-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 53,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "general-props-hull-collider-kinematic.glb",
+      "profile": "general",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "general-props-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 5,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "general-props-mesh-collider.glb",
+      "profile": "general",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "general-props-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 5,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-turret-flat.glb",
+      "profile": "godot",
+      "variant": "flat",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-turret-flat.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 69,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-turret-palette-lods.glb",
+      "profile": "godot",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-turret-palette-lods.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 69,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-turret-pieces-collider-dynamic.glb",
+      "profile": "godot",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "godot-turret-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 69,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-turret-hull-collider-kinematic.glb",
+      "profile": "godot",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "godot-turret-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-turret-mesh-collider.glb",
+      "profile": "godot",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-turret-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-box-flat.glb",
+      "profile": "godot",
+      "variant": "flat",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-box-flat.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 29,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-box-palette-lods.glb",
+      "profile": "godot",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-box-palette-lods.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 29,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-box-pieces-collider-dynamic.glb",
+      "profile": "godot",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "godot-box-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 29,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-box-hull-collider-kinematic.glb",
+      "profile": "godot",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "godot-box-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 2,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-box-mesh-collider.glb",
+      "profile": "godot",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-box-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 2,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-hardware-flat.glb",
+      "profile": "godot",
+      "variant": "flat",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-hardware-flat.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 74,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-hardware-palette-lods.glb",
+      "profile": "godot",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-hardware-palette-lods.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 74,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-hardware-pieces-collider-dynamic.glb",
+      "profile": "godot",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "godot-hardware-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 74,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-hardware-hull-collider-kinematic.glb",
+      "profile": "godot",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "godot-hardware-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-hardware-mesh-collider.glb",
+      "profile": "godot",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-hardware-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-props-flat.glb",
+      "profile": "godot",
+      "variant": "flat",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-props-flat.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 53,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-props-palette-lods.glb",
+      "profile": "godot",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-props-palette-lods.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 53,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-props-pieces-collider-dynamic.glb",
+      "profile": "godot",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "godot-props-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 53,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-props-hull-collider-kinematic.glb",
+      "profile": "godot",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "godot-props-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 5,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "godot-props-mesh-collider.glb",
+      "profile": "godot",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "godot-props-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 5,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-turret-flat.glb",
+      "profile": "unity",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "unity-turret-flat.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-turret-palette-lods.glb",
+      "profile": "unity",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "unity-turret-palette-lods.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-turret-pieces-collider-dynamic.glb",
+      "profile": "unity",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "unity-turret-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 69,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-turret-hull-collider-kinematic.glb",
+      "profile": "unity",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "unity-turret-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-turret-mesh-collider.glb",
+      "profile": "unity",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "unity-turret-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-box-flat.glb",
+      "profile": "unity",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "unity-box-flat.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 0,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-box-palette-lods.glb",
+      "profile": "unity",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "unity-box-palette-lods.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 0,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-box-pieces-collider-dynamic.glb",
+      "profile": "unity",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "unity-box-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 29,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-box-hull-collider-kinematic.glb",
+      "profile": "unity",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "unity-box-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 2,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-box-mesh-collider.glb",
+      "profile": "unity",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "unity-box-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 2,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-hardware-flat.glb",
+      "profile": "unity",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "unity-hardware-flat.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-hardware-palette-lods.glb",
+      "profile": "unity",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "unity-hardware-palette-lods.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-hardware-pieces-collider-dynamic.glb",
+      "profile": "unity",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "unity-hardware-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 74,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-hardware-hull-collider-kinematic.glb",
+      "profile": "unity",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "unity-hardware-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-hardware-mesh-collider.glb",
+      "profile": "unity",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "unity-hardware-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-props-flat.glb",
+      "profile": "unity",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "unity-props-flat.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 0,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-props-palette-lods.glb",
+      "profile": "unity",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "unity-props-palette-lods.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 0,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-props-pieces-collider-dynamic.glb",
+      "profile": "unity",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "unity-props-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 53,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-props-hull-collider-kinematic.glb",
+      "profile": "unity",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "unity-props-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 5,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "unity-props-mesh-collider.glb",
+      "profile": "unity",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "unity-props-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 5,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-turret-flat.glb",
+      "profile": "roblox",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "roblox-turret-flat.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-turret-palette-lods.glb",
+      "profile": "roblox",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "roblox-turret-palette-lods.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-turret-pieces-collider-dynamic.glb",
+      "profile": "roblox",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "roblox-turret-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 69,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-turret-hull-collider-kinematic.glb",
+      "profile": "roblox",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "roblox-turret-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-turret-mesh-collider.glb",
+      "profile": "roblox",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "roblox-turret-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 4758
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-box-flat.glb",
+      "profile": "roblox",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "roblox-box-flat.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 0,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-box-palette-lods.glb",
+      "profile": "roblox",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "roblox-box-palette-lods.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 0,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-box-pieces-collider-dynamic.glb",
+      "profile": "roblox",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "roblox-box-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 29,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-box-hull-collider-kinematic.glb",
+      "profile": "roblox",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "roblox-box-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 2,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-box-mesh-collider.glb",
+      "profile": "roblox",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "roblox-box-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 2,
+        "shapes": 2,
+        "triangles": 376
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-hardware-flat.glb",
+      "profile": "roblox",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "roblox-hardware-flat.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-hardware-palette-lods.glb",
+      "profile": "roblox",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "roblox-hardware-palette-lods.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 0,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-hardware-pieces-collider-dynamic.glb",
+      "profile": "roblox",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "roblox-hardware-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 74,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-hardware-hull-collider-kinematic.glb",
+      "profile": "roblox",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "roblox-hardware-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-hardware-mesh-collider.glb",
+      "profile": "roblox",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "roblox-hardware-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 6,
+        "shapes": 6,
+        "triangles": 9900
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-props-flat.glb",
+      "profile": "roblox",
+      "variant": "flat",
+      "imported": {
+        "bodies": [],
+        "file": "roblox-props-flat.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 0,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-props-palette-lods.glb",
+      "profile": "roblox",
+      "variant": "palette+lods",
+      "imported": {
+        "bodies": [],
+        "file": "roblox-props-palette-lods.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 0,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-props-pieces-collider-dynamic.glb",
+      "profile": "roblox",
+      "variant": "pieces collider, dynamic",
+      "imported": {
+        "bodies": [
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D",
+          "RigidBody3D"
+        ],
+        "file": "roblox-props-pieces-collider-dynamic.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 53,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-props-hull-collider-kinematic.glb",
+      "profile": "roblox",
+      "variant": "hull collider, kinematic",
+      "imported": {
+        "bodies": [
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D",
+          "AnimatableBody3D"
+        ],
+        "file": "roblox-props-hull-collider-kinematic.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 5,
+        "triangles": 18680
+      },
+      "differences": []
+    },
+    {
+      "file": "roblox-props-mesh-collider.glb",
+      "profile": "roblox",
+      "variant": "mesh collider",
+      "imported": {
+        "bodies": [
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D",
+          "StaticBody3D"
+        ],
+        "file": "roblox-props-mesh-collider.glb",
+        "loaded": true,
+        "meshes": 5,
+        "shapes": 5,
+        "triangles": 18680
+      },
+      "differences": []
+    }
+  ]
+}

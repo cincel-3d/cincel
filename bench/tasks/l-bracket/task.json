@@ -1,0 +1,6 @@
+{
+  "category": "exact",
+  "level": 2,
+  "prompt": "An L-shaped bracket bent from 5 mm plate, 40 mm wide along Y (y from -20 to 20). The horizontal leg lies on z = 0..5 and runs along X from x = 0 to x = 60. The vertical leg occupies x = 0..5 and rises from z = 0 to z = 50. The inside corner (where the legs meet, at x = 5, z = 5) has a 5 mm fillet. Two through holes of diameter 6 mm in the horizontal leg at x = 40, y = -10 and y = 10, and one through hole of diameter 6 mm in the vertical leg at y = 0, z = 35.",
+  "checks": { "bodies": 1, "holes": 3, "size": [60, 40, 50] }
+}
