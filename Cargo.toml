@@ -59,3 +59,9 @@ opt-level = "s"
 opt-level = "s"
 [profile.dist.package.gltf-json]
 opt-level = "s"
+
+# Fat LTO runs its whole-program pass at the opt-level of the crate that links. For wasm32 that pass
+# at -O3 took 42 hours (LLVM 23.1); at "s" it takes minutes and, because every dependency is still
+# optimized at -O3 first, the engine runs as fast (measured 2026-12-11) and the file is smaller.
+[profile.dist.package.cincel-wasm]
+opt-level = "s"

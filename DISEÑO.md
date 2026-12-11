@@ -266,7 +266,7 @@ Peso medido tras la fase 4 (perfil `dist`): `cincel-mcp` 15,0 MB (6,9 MB comprim
 - banco de IA listo: 16 tareas públicas y 5 ocultas, calificación por IoU de volumen y por pieza (cada pieza en su propio STL) y Chamfer, pass@k e intervalos. Falta correrlo con modelos reales (cuesta dinero; necesita permiso);
 - `cincel-simplify`: puerto propio de meshoptimizer a Rust, idéntico bit a bit al original en mallas con costuras, bordes y aristas duras. Quita el compilador de C++ y permite WebAssembly;
 - un solo ejecutable `cincel`: `cincel mcp` arranca el servidor y `cincel guion.ts --export x.glb|x.stl|x.step` ejecuta un guion;
-- `@cincel-3d/engine`: el motor en WebAssembly. Los guiones corren en el JavaScript del anfitrión y las exportaciones dan los mismos bytes que el motor nativo;
+- `@cincel-3d/engine`: el motor en WebAssembly. Los guiones corren en el JavaScript del anfitrión y las exportaciones dan los mismos bytes que el motor nativo. Pesa 7,6 MB (2,7 MB comprimido). La pasada final de LTO va en `opt-level = "s"`: en `-O3` tardaba 42 horas con LLVM 23.1. Ahora tarda 3 minutos y corre igual de rápido, porque cada dependencia ya llega optimizada en `-O3` (medido el 2026-12-11);
 - paquetes npm `cincel` (lanzador de 7 kB) y `@cincel-3d/<plataforma>` (8 compilaciones), `server.json` para el registro MCP y flujos de GitHub para pruebas y publicación con *trusted publishing* (sin claves guardadas);
 - informe más corto: los triángulos van en total en el encabezado y un informe largo se recorta solo (ver 5.3);
 - render: el contorno y la resolución recorren solo las columnas con piezas. La vista de 512 px pasó de 4,4 a 3,6 ms de mediana con los mismos bytes;

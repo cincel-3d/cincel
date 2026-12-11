@@ -38,11 +38,13 @@ function targetDirectory(): string {
 }
 
 checkBindgen();
-run("cargo", ["build", "--profile", "dist", "--target", TARGET, "-p", "cincel-wasm"]);
+// Not stripped: stripping also drops the target_features section that wasm-bindgen reads to pick
+// the wasm features it may use; it removes the names itself instead (and the file ends up smaller).
+run("cargo", ["build", "--profile", "dist", "--config", "profile.dist.strip=false", "--target", TARGET, "-p", "cincel-wasm"]);
 const COMPILED = join(targetDirectory(), TARGET, "dist", "cincel_wasm.wasm");
 rmSync(OUTPUT, { recursive: true, force: true });
 mkdirSync(OUTPUT);
-run("wasm-bindgen", ["--target", "web", "--out-dir", OUTPUT, "--no-typescript", COMPILED]);
+run("wasm-bindgen", ["--target", "web", "--out-dir", OUTPUT, "--no-typescript", "--remove-name-section", "--remove-producers-section", COMPILED]);
 for (const license of ["LICENSE-MIT", "LICENSE-APACHE"]) copyFileSync(join(ROOT, license), join(PACKAGE, license));
 const megabytes = statSync(join(OUTPUT, "cincel_wasm_bg.wasm")).size / 1e6;
 console.log(`@cincel-3d/engine built: wasm ${megabytes.toFixed(2)} MB`);
