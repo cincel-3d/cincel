@@ -15,7 +15,8 @@ debug = "line-tables-only"
 cincel-scene = { path = "crates/cincel-scene", version = "0.1.0" }
 cincel-kernel = { path = "crates/cincel-kernel", version = "0.1.0" }
 cincel-graph = { path = "crates/cincel-graph", version = "0.1.0" }
-cincel-script = { path = "crates/cincel-script", version = "0.1.0" }
+# Without QuickJS by default, so the wasm build can leave it out; native crates turn it on.
+cincel-script = { path = "crates/cincel-script", version = "0.1.0", default-features = false }
 cincel-render = { path = "crates/cincel-render", version = "0.1.0" }
 cincel-export = { path = "crates/cincel-export", version = "0.1.0" }
 cincel-session = { path = "crates/cincel-session", version = "0.1.0" }

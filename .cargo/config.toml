@@ -1,0 +1,7 @@
+# Shared by every checkout; machine-specific settings belong in a config file outside the repository.
+
+[env]
+# crates/cincel-simplify's tests compare the Rust port bit for bit with meshoptimizer, the C++ original.
+# Clang fuses a*b+c into one FMA by default on ARM64 (Apple and Linux ARM), which changes the
+# reference's last bits; Rust never fuses, so the reference is compiled without fusing too.
+CXXFLAGS = "-ffp-contract=off"

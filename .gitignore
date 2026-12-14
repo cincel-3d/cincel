@@ -1,5 +1,4 @@
 /target
-/.cargo/config.toml
 /acceptance/out/
 /bench/node_modules/
 /bench/out/

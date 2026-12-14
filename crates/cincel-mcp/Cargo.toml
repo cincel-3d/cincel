@@ -10,7 +10,7 @@ rust-version.workspace = true
 cincel-scene.workspace = true
 cincel-kernel = { workspace = true, features = ["parallel"] }
 cincel-session.workspace = true
-cincel-script.workspace = true
+cincel-script = { workspace = true, features = ["quickjs"] }
 cincel-render = { workspace = true, features = ["parallel"] }
 cincel-export.workspace = true
 cincel-reference.workspace = true

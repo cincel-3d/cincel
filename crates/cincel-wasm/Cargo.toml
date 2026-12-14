@@ -16,7 +16,7 @@ cincel-scene.workspace = true
 cincel-kernel.workspace = true
 cincel-session.workspace = true
 # Without QuickJS: the host's own JavaScript engine runs scripts (see npm/engine/run.js).
-cincel-script = { workspace = true, default-features = false }
+cincel-script.workspace = true
 cincel-render.workspace = true
 cincel-export.workspace = true
 # Pinned: the wasm-bindgen CLI that generates the JavaScript glue must be this exact version.
