@@ -11,12 +11,22 @@ use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
 const USAGE: &str = "usage: cincel mcp                 serve the MCP tools over stdio
-       cincel <script.ts> [--export <file.glb|file.stl|file.step>]...";
+       cincel <script.ts> [--export <file.glb|file.stl|file.step>]...
+       cincel --version | --help";
 const MCP_COMMAND: &str = "mcp";
 
+#[derive(Debug)]
 struct Arguments {
     script: PathBuf,
     exports: Vec<PathBuf>,
+}
+
+/// What the command line asks for, apart from `mcp`.
+#[derive(Debug)]
+enum Request {
+    Help,
+    Version,
+    Run(Arguments),
 }
 
 fn main() -> ExitCode {
@@ -34,7 +44,17 @@ fn main() -> ExitCode {
 }
 
 fn run() -> Result<(), String> {
-    let arguments = parse_arguments(std::env::args().skip(1))?;
+    let arguments = match parse_arguments(std::env::args().skip(1))? {
+        Request::Run(arguments) => arguments,
+        Request::Help => {
+            println!("{USAGE}");
+            return Ok(());
+        }
+        Request::Version => {
+            println!("cincel {}", env!("CARGO_PKG_VERSION"));
+            return Ok(());
+        }
+    };
     let source = std::fs::read_to_string(&arguments.script)
         .map_err(|error| format!("cannot read {}: {error}", arguments.script.display()))?;
     let mut session = Session::new(Units::Millimeter, Resolution::default());
@@ -62,16 +82,38 @@ fn encode(session: &mut Session, scene: &cincel_scene::Scene, path: &Path) -> Re
     }
 }
 
-fn parse_arguments(mut arguments: impl Iterator<Item = String>) -> Result<Arguments, String> {
+fn parse_arguments(mut arguments: impl Iterator<Item = String>) -> Result<Request, String> {
     let mut script = None;
     let mut exports = Vec::new();
     while let Some(argument) = arguments.next() {
         match argument.as_str() {
             "--export" => exports.push(PathBuf::from(arguments.next().ok_or(USAGE)?)),
-            "-h" | "--help" => return Err(USAGE.to_string()),
+            "-h" | "--help" => return Ok(Request::Help),
+            "-V" | "--version" => return Ok(Request::Version),
+            option if option.starts_with('-') => return Err(format!("unknown option `{option}`\n{USAGE}")),
             _ if script.is_none() => script = Some(PathBuf::from(argument)),
             _ => return Err(format!("unexpected argument `{argument}`\n{USAGE}")),
         }
     }
-    Ok(Arguments { script: script.ok_or(USAGE)?, exports })
+    Ok(Request::Run(Arguments { script: script.ok_or(USAGE)?, exports }))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn parse(line: &str) -> Result<Request, String> {
+        parse_arguments(line.split_whitespace().map(String::from))
+    }
+
+    #[test]
+    fn flags_and_scripts_are_told_apart() {
+        assert!(matches!(parse("--version"), Ok(Request::Version)));
+        assert!(matches!(parse("-h"), Ok(Request::Help)));
+        assert!(parse("--frobnicate").unwrap_err().starts_with("unknown option `--frobnicate`"));
+        let Ok(Request::Run(arguments)) = parse("part.ts --export a.glb --export b.step") else { panic!("not a run") };
+        assert_eq!(arguments.script, PathBuf::from("part.ts"));
+        assert_eq!(arguments.exports, [PathBuf::from("a.glb"), PathBuf::from("b.step")]);
+        assert!(parse("").is_err());
+    }
 }
