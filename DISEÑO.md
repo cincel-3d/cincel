@@ -272,7 +272,7 @@ Peso medido tras la fase 4 (perfil `dist`): `cincel-mcp` 15,0 MB (6,9 MB comprim
 - render: el contorno y la resolución recorren solo las columnas con piezas. La vista de 512 px pasó de 4,4 a 3,6 ms de mediana con los mismos bytes;
 - README en inglés y español, y `docs/exports.md`.
 
-Pendiente, con permiso: publicar (GitHub, npm, registro MCP), correr el banco de IA con modelos reales e importar a mano en Unity 6 y Roblox Studio.
+Publicado el 2026-12-14: repositorio https://github.com/cincel-3d/cincel, versión v0.1.0 con binarios para 8 plataformas, 10 paquetes en npm (cuenta `cincel-3d`, con *trusted publishing* activo para las próximas versiones) y `io.github.cincel-3d/cincel` en el registro MCP. Pendiente, con permiso: correr el banco de IA con modelos reales e importar a mano en Unity 6 y Roblox Studio.
 
 Nota de versiones: desde 26.1 Mojang numera por año (26.4 salió el 2026-12-08); `minecraft-java-26.4` se compara bien con las 1.21.x.
 
@@ -283,7 +283,7 @@ Nota de versiones: desde 26.1 Mojang numera por año (26.4 salió el 2026-12-08)
 | 2 | Receta: referencia, calibración, regla, ficha, comparación por pieza, render de IDs | 2 semanas |
 | 3 | Juego: UV, paleta, pintura proyectada, LODs, colisiones, perfiles de destino (Minecraft y Roblox primero, ver 5.7). **Hecha** (2026-12-09) | 2 semanas |
 | 4 | B-rep y STEP (`arris`), SDF (campos propios), bisel, subdivisión, biblioteca de piezas. **Hecha** (2026-12-09) | 2–3 semanas |
-| 5 | Benchmark completo, paquete npm, documentación, publicación. **Hecha salvo publicar** (2026-12-09) | 1 semana |
+| 5 | Benchmark completo, paquete npm, documentación, publicación. **Hecha** (publicada el 2026-12-14) | 1 semana |
 
 ## 9. Riesgos
 
